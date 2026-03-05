@@ -1,0 +1,6 @@
+.btn-brand {
+  @extend .btn;
+  @extend .btn-primary;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
